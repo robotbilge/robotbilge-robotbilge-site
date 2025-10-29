@@ -137,3 +137,13 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+
+
+npx create-next-app@latest robotbilge-site
+cd robotbilge-site
+git init
+git remote add origin https://github.com/kullaniciadi/robotbilge-site.git
+git add .
+git commit -m "İlk yükleme"
+git push -u origin main
